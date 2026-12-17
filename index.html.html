@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff7f5">
+<title>你对TA的心动，究竟到了哪一步？</title>
+<style>
+:root{--ink:#352b35;--muted:#8a7d87;--pink:#e9879c;--rose:#f7dce2;--cream:#fffaf6;--line:#f0e5e3;--plum:#76566d;--green:#6e8b7b}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#fff8f5 0%,#fff 52%,#fbf0f2 100%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}.shell{width:min(100%,560px);margin:0 auto;padding:22px 18px 42px;min-height:100vh;display:flex;flex-direction:column}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;color:var(--muted);font-size:12px;letter-spacing:.08em}.brand{font-weight:700;color:var(--plum)}.pill{border:1px solid var(--line);padding:6px 10px;border-radius:99px;background:#ffffffa8}
+.panel{background:#fff;border:1px solid #f3e8e7;border-radius:25px;padding:25px 21px;box-shadow:0 14px 38px #9c657012}.hero{text-align:center;padding:34px 22px 30px}.eyebrow{color:var(--pink);font-size:12px;letter-spacing:.18em;font-weight:700}.hero h1{font-size:30px;line-height:1.35;margin:14px 0 12px;letter-spacing:-.04em}.hero p{color:var(--muted);font-size:14px;line-height:1.8;margin:0 auto;max-width:330px}.spark{font-size:34px;margin-bottom:8px}.btn{border:0;border-radius:999px;padding:14px 22px;background:var(--ink);color:white;font-weight:650;width:100%;margin-top:20px;box-shadow:0 8px 18px #352b3520}.btn.secondary{background:#fff;color:var(--plum);border:1px solid var(--line);box-shadow:none}.btn:disabled{opacity:.4;cursor:not-allowed}.field{width:100%;border:1px solid var(--line);border-radius:14px;padding:15px 14px;margin-top:20px;outline:none;background:#fffaf9;text-align:center;letter-spacing:.15em}.hint{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}.error{color:#c65f78;font-size:13px;min-height:20px;text-align:center;margin-top:8px}
+.progress-wrap{margin:0 0 22px}.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px;margin-bottom:9px}.track{height:6px;background:#f3e9e9;border-radius:9px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#e98ba1,#bb8ba6);border-radius:9px;transition:width .25s}
+.qnum{color:var(--pink);font-size:12px;font-weight:700;letter-spacing:.14em}.question{font-size:23px;line-height:1.5;margin:12px 0 8px;letter-spacing:-.03em}.sub{font-size:13px;color:var(--muted);margin-bottom:22px}.option{display:flex;align-items:flex-start;gap:12px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 14px;margin:10px 0;color:var(--ink);line-height:1.55;transition:.15s}.option .letter{flex:none;width:27px;height:27px;border-radius:50%;background:#fff0f2;color:#c76d85;display:grid;place-items:center;font-weight:700;font-size:12px}.option.selected{border-color:#e78ca0;background:#fff7f8;box-shadow:0 0 0 2px #f9e4e9}.nav{display:flex;gap:10px;margin-top:18px}.nav .btn{margin:0}.nav .secondary{width:38%}.nav .primary{flex:1}
+.result-head{text-align:center;padding:26px 10px 18px}.score-label{font-size:12px;letter-spacing:.15em;color:var(--muted)}.score{font-size:66px;line-height:1.1;color:var(--plum);font-weight:800;letter-spacing:-.06em;margin:8px 0}.level{display:inline-block;background:#fff0f2;color:#b45f78;padding:8px 15px;border-radius:99px;font-size:13px;font-weight:700}.result-head h2{font-size:24px;margin:18px 0 8px}.desc{font-size:14px;line-height:1.85;color:#746773}.section-title{font-size:16px;margin:0 0 14px}.metric{margin:13px 0}.metric-row{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}.metric-row span:last-child{color:var(--plum);font-weight:700}.bar{height:8px;background:#f4ecec;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#e9a1ad,#b88ba9);border-radius:8px}.persona{background:linear-gradient(135deg,#fff5f5,#f9f1f7);border:1px solid #f0e2e8;border-radius:20px;padding:20px;margin:14px 0}.persona .emoji{font-size:30px}.persona h3{font-size:21px;margin:8px 0}.persona p{font-size:14px;line-height:1.8;color:#6f626e;margin:8px 0}.quote{color:#a45e78;font-weight:650}.advice{font-size:14px;line-height:1.9;color:#655965}.mini{font-size:12px;color:var(--muted);line-height:1.7}.share-wrap{text-align:center}.share-canvas{width:100%;max-width:340px;border-radius:18px;box-shadow:0 8px 25px #76566d20;margin:10px auto 4px;display:block}.hidden{display:none!important}.foot{text-align:center;color:#a99ba4;font-size:11px;line-height:1.7;margin-top:auto;padding-top:26px}
+@media(max-width:380px){.hero h1{font-size:26px}.question{font-size:21px}.panel{padding:21px 17px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="top"><span class="brand">♡ HEART NOTES</span><span class="pill">一份关于心动的小测试</span></div>
+  <main id="app"></main>
+  <div class="foot">仅供娱乐与自我探索，不属于专业心理测评。<br>喜欢TA是一件事，也别忘了好好喜欢自己。</div>
+</div>
+<script>
+/* 第一版访问密码：上线前可在此修改。前端统一密码仅用于轻量访问验证，不是强安全措施。 */
+const ACCESS_PASSWORD = "HEART520";
+const questions = [
+["看到一件有趣的事，你第一反应会是？",["想马上分享给TA，甚至会想象TA的反应","觉得TA可能会感兴趣，但不一定会发","自己觉得有趣就好，不会特别想到TA"],"心动关注"],
+["在人群里突然看到TA，你通常会？",["视线会不自觉跟过去，心情也跟着变好","会注意到TA，但很快继续做自己的事","和平时差不多，不会有特别反应"],"心动关注"],
+["关于TA的社交动态，你属于哪一种？",["更新会留意，偶尔还会反复看","刷到会看，不会特意去找","很少关注，想起来才看"],"心动关注"],
+["一天快结束时，你想起TA的频率是？",["经常，甚至会回想当天的小细节","偶尔想起，通常有触发点","不太会，生活里还有很多别的事"],"心动关注"],
+["TA突然主动找你聊天，你会？",["明显开心，会认真琢磨怎么回复","心情不错，正常聊下去","看当时有没有空，和平时差不多"],"情感投入"],
+["听说TA最近有烦心事，你会？",["会主动关心，也愿意花时间听TA说","如果有机会会问问情况","觉得这是TA自己的事，不特别介入"],"情感投入"],
+["为了更了解TA，你会不会留意TA喜欢的东西？",["会，甚至愿意去了解自己原本不熟悉的领域","偶尔留意，碰巧聊到会记住","不会刻意做这件事"],"情感投入"],
+["想到和TA单独相处，你的感觉更接近？",["很期待，也会提前想象相处的画面","可以呀，顺其自然","没什么特别感觉，视情况而定"],"情感投入"],
+["如果TA主动约你，你会？",["大概率会答应，还会期待那天快点到","看时间和安排，合适就去","不一定，会按自己的计划决定"],"关系期待"],
+["你有没有想象过和TA成为恋人后的日常？",["有，而且脑海里已经出现不少具体画面","偶尔想过，但不会沉浸太久","基本没有想过"],"关系期待"],
+["如果知道TA目前单身，你会？",["会有一点雀跃，觉得好像多了可能性","知道了，但不会因此改变什么","没太大感觉"],"关系期待"],
+["如果TA对你表现出明显好感，你会？",["会认真考虑你们有没有进一步发展的可能","会开心，也想再观察看看","可能会有点意外，但不一定想发展"],"关系期待"],
+["一段时间没联系，你更可能？",["找个自然的话题主动联系TA","想联系，但会先看看有没有合适机会","不会特意联系，等有事再说"],"主动靠近"],
+["如果出现一个自然见面的机会，你会？",["愿意把握机会，主动创造一点交流","看情况，有合适理由就参与","不太会为了见TA改变安排"],"主动靠近"],
+["有件事很想告诉TA，但不确定TA是否感兴趣，你会？",["还是会分享，顺便看看TA的反应","会先判断话题合不合适","通常就不说了"],"主动靠近"],
+["意识到自己对TA有好感后，你会？",["愿意释放一些信号，看看能不能更进一步","先观察一阵，确认感觉再行动","倾向于放在心里，不主动表达"],"主动靠近"],
+["TA很久没有回复你，你通常会？",["会有点在意，但能先去做自己的事","会反复猜原因，心情受一些影响","容易一直惦记，忍不住检查消息"],"自我稳定"],
+["看到TA和其他异性走得近，你会？",["会注意到，但尊重TA的社交边界","心里有点酸，会观察一阵","容易比较、吃醋，甚至影响心情"],"自我稳定"],
+["如果TA没有给出你期待的回应，你会？",["接受现状，调整投入，不影响自己的生活","会失落一阵，再慢慢消化","会反复琢磨是不是自己哪里不够好"],"自我稳定"],
+["你觉得目前自己在这段关系里的状态是？",["有好感，但生活重心仍然在自己身上","有时很清醒，有时又容易被TA影响","情绪很容易跟着TA的反应起伏"],"自我稳定"]
+];
+const dims = ["心动关注","情感投入","关系期待","主动靠近","自我稳定"];
+const levels = [
+[20,"浅浅好感","有一点吸引，但TA还没有真正走进你的情感中心。你可能觉得TA不错，却仍然保留着自己的节奏。"],
+[40,"若即若离","你对TA有些在意，但这份好感还在观察期。偶尔会关注，偶尔又觉得没必要想太多。"],
+[60,"小鹿乱撞","TA已经开始占据你的一部分注意力。你会期待互动，也会在一些小细节里感受到心情变化。"],
+[80,"认真心动","这份好感已经不只是随便看看。你愿意投入时间，也开始认真考虑两个人有没有进一步的可能。"],
+[100,"深度上头","你的关注、投入和期待都相当明显。心动很真实，但记得关系需要两个人一起回应，不必独自把故事演完。"]
+];
+const personas = [
+{name:"藏不住的收藏家",emoji:"🔖",target:[90,75,55,20,75],tag:"关注很多，行动谨慎",line:"你说你只是随便看看，但TA的小细节，你可能都悄悄收进了收藏夹。",body:"你擅长观察，也很容易记住与TA有关的小事。你的心动未必声势浩大，却藏在一次次留意里。",tip:"别只做安静的观众。找一个轻松的话题开启交流，让TA也有机会认识真实的你。"},
+{name:"等风来的诗人",emoji:"🌙",target:[60,70,90,15,65],tag:"期待很多，主动很少",line:"你不是没有机会，只是总想等一个刚刚好的时机。",body:"你对关系有不少想象，也会期待某个自然的契机。但如果一直等待，故事可能就停在脑内预告片。",tip:"不用突然告白。从一次自然的问候、一次具体的邀约开始，给关系一点真实进展。"},
+{name:"勇敢的靠近者",emoji:"🏹",target:[75,80,85,95,75],tag:"愿意表达，也愿意行动",line:"你已经在想下一次见面了，TA可能还不知道你上次为什么刚好出现。",body:"你不太满足于原地猜测，愿意创造相处机会。你的坦率是优点，也让关系更容易从想象走向现实。",tip:"继续真诚，但也留意对方是否有来有往。主动不等于一个人承担全部进度。"},
+{name:"理性的观察家",emoji:"🧭",target:[45,55,50,35,95],tag:"慢热谨慎，边界清楚",line:"你不是在谈恋爱，你像是在给TA做一份长期背景调查。",body:"你需要时间确认感觉，也重视自己的生活秩序。你不容易被一时情绪带着走，但有时也可能因为过度谨慎而错过表达。",tip:"不必等到百分之百确定才行动。一次轻松的互动，也可以只是收集真实信息。"},
+{name:"温柔的陪伴者",emoji:"☁️",target:[65,95,70,65,95],tag:"认真投入，稳定温柔",line:"TA可能只是随口一说，你已经默默记进了自己的备忘录。",body:"你会认真听、认真记，也愿意在细节里照顾对方。你的投入很珍贵，但别忘了自己的需求也值得被看见。",tip:"表达关心的同时，也给对方回应你的空间。好的关系不是只有你一直在付出。"},
+{name:"心动的幻想家",emoji:"💭",target:[75,75,100,55,20],tag:"期待丰富，容易被牵动",line:"你们现实可能还没牵手，但你的脑内连续剧已经更新到大结局了。",body:"你很容易感受到关系里的可能性，也会把一些小信号放进想象中。浪漫是你的天赋，但现实反馈同样重要。",tip:"把注意力从猜测拉回互动本身。看对方实际做了什么，而不只看你希望发生什么。"},
+{name:"自由的心动者",emoji:"🌿",target:[75,65,65,55,100],tag:"有心动，也有自己的生活",line:"你确实心动了，但你的生活可不会因为TA暂停营业。",body:"你能享受喜欢一个人的感觉，也能照常照顾自己的生活。你不急着抓住答案，这种稳定让你保有主动选择的空间。",tip:"保持自己的节奏，也别把独立变成完全不表达。适度释放好感，能让对方知道你的心意。"},
+{name:"反复横跳的侦探",emoji:"🕵️",target:[95,55,65,50,45],tag:"细节分析很多，行动犹豫",line:"你已经分析了TA八百个细节，唯独还没问过TA本人。",body:"你会捕捉语气、时间、表情和各种微妙变化，试图拼出一个确定答案。但有些问题，只有真实交流才能回答。",tip:"给自己设一个小小的行动目标：发起一次轻松对话。别让分析代替相处。"}
+];
+const app=document.getElementById("app");
+let answers=Array(20).fill(null), current=0, result=null;
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function renderGate(){app.innerHTML=`<section class="panel hero"><div class="spark">♡</div><div class="eyebrow">A LITTLE HEART CHECK</div><h1>你对TA的心动，<br>究竟到了哪一步？</h1><p>20道轻松小题，看看你的心动指数、相处倾向，以及专属心动人格。</p><input id="pw" class="field" type="password" placeholder="请输入测试密码" autocomplete="off"><div id="err" class="error"></div><button class="btn" id="enter">解锁测试 →</button><div class="hint">约5分钟 · 无需注册 · 答案仅在当前设备计算</div></section>`;document.getElementById("enter").onclick=()=>{if(document.getElementById("pw").value===ACCESS_PASSWORD){sessionStorage.setItem("heart_access","1");renderIntro()}else document.getElementById("err").textContent="密码不正确，再试一次吧。"};document.getElementById("pw").addEventListener("keydown",e=>{if(e.key==="Enter")document.getElementById("enter").click()})}
+function renderIntro(){app.innerHTML=`<section class="panel hero"><div class="spark">✦</div><div class="eyebrow">BE HONEST WITH YOUR HEART</div><h1>先别急着给这段关系下定义。</h1><p>凭第一直觉作答就好。测试关注的是你的感受与行为，不代表TA真实的想法，也没有标准答案。</p><button class="btn" id="start">开始答题</button><div class="hint">共20题 · 单题作答 · 可返回修改</div></section>`;document.getElementById("start").onclick=()=>{current=0;renderQuestion()}}
+function renderQuestion(){let q=questions[current],selected=answers[current];app.innerHTML=`<div class="progress-wrap"><div class="progress-meta"><span>你的心动进度</span><span>${current+1} / 20</span></div><div class="track"><div class="fill" style="width:${(current+1)*5}%"></div></div></div><section class="panel"><div class="qnum">QUESTION ${String(current+1).padStart(2,"0")} · ${q[2]}</div><div class="question">${q[0]}</div><div class="sub">选择最接近你真实反应的一项</div>${q[1].map((o,i)=>`<button class="option ${selected===i?'selected':''}" data-i="${i}"><span class="letter">${"ABC"[i]}</span><span>${o}</span></button>`).join("")}<div class="nav"><button class="btn secondary" id="prev" ${current===0?'disabled':''}>上一步</button><button class="btn primary" id="next" ${selected===null?'disabled':''}>${current===19?'查看结果':'下一题'}</button></div></section>`;app.querySelectorAll(".option").forEach(b=>b.onclick=()=>{answers[current]=Number(b.dataset.i);renderQuestion()});document.getElementById("prev").onclick=()=>{if(current>0){current--;renderQuestion()}};document.getElementById("next").onclick=()=>{if(answers[current]===null)return;if(current<19){current++;renderQuestion()}else calculate()}}
+function calculate(){
+ try{
+  if(answers.some(a=>a===null||a===undefined)){alert("还有题目没有完成，请检查后再查看结果。");return;}
+  const points=answers.map(a=>[5,2.5,0][a]);
+  const dim={};
+  dims.forEach((d,di)=>{const slice=points.slice(di*4,di*4+4);dim[d]=Math.round(slice.reduce((a,b)=>a+b,0)/20*100);});
+  const heart=Math.round(points.slice(0,16).reduce((a,b)=>a+b,0)/80*100);
+  const stability=dim["自我稳定"];
+  const level=levels.find(x=>heart<=x[0])||levels[levels.length-1];
+  const vector=[dim[dims[0]],dim[dims[1]],dim[dims[2]],dim[dims[3]],stability];
+  const ranked=personas.map((p,idx)=>({idx,dist:Math.sqrt(p.target.reduce((sum,target,i)=>sum+Math.pow(vector[i]-target,2),0))})).sort((a,b)=>a.dist-b.dist);
+  const persona=personas[ranked[0].idx];
+  result={heart,stability,dim,level,persona};
+  renderResult();
+ }catch(err){
+  console.error("Result calculation/render error:",err);
+  app.innerHTML=`<section class="panel hero"><div class="spark">♡</div><h2>结果生成时遇到一点问题</h2><p>你的答案已完成，但结果页暂时无法显示。请点击下方按钮重新生成；如果仍有问题，请把页面截图发给客服或产品维护者。</p><button class="btn" id="retryResult">重新生成结果</button></section>`;
+  document.getElementById("retryResult").onclick=()=>renderResult();
+ }
+}
+
+const levelDetails = {
+"浅浅好感": {
+title:"有吸引力，但还在认识阶段",
+detail:"目前这份好感更像是一个刚刚亮起的小信号：你可能欣赏TA某些特质，也愿意在合适的时候多了解一点，但TA还没有明显改变你的日常节奏。你不需要急着判断这是不是喜欢。比起马上给关系命名，现在更适合看看真实相处时，你是否依然觉得舒服、有趣，也愿意继续了解。",
+action:"给自己一个轻松的观察窗口。可以从共同话题、日常交流开始，不必刻意制造暧昧，也不用为了确认感觉而频繁关注TA。"
+},
+"若即若离": {
+title:"有在意，但还没有完全投入",
+detail:"你对TA并不是毫无感觉，只是这份在意还没有稳定地转化成投入。可能是你还在了解TA，也可能是现实互动不够多，所以心里时而靠近、时而退后。这个阶段最容易发生的事，是用零散的细节反复猜测关系，却没有足够真实的相处信息。",
+action:"先别急着给对方下结论。试着增加一两次自然、轻松的交流，观察你们是否聊得来、对方是否也愿意延续互动。让真实相处替代单方面猜测。"
+},
+"小鹿乱撞": {
+title:"TA已经开始影响你的心情和期待",
+detail:"你对TA的关注、情绪投入或关系想象已经比较明显。也许一条消息就能让你开心一阵，也许一次普通互动会被你记很久。这说明这份好感正在变得具体。不过，心动带来的期待有时会跑在现实进展前面，记得区分「我希望如此」和「对方实际表达了什么」。",
+action:"可以适度释放好感，例如主动开启一次对话、提出一个轻松的共同活动。然后留意对方是否也会主动、回应和投入，不要只靠自己推动关系。"
+},
+"认真心动": {
+title:"你已经愿意为这段关系留出位置",
+detail:"这份好感不再只是短暂的新鲜感。你愿意花时间了解TA，也会考虑两个人是否有进一步发展的可能。接下来真正重要的，不是把喜欢表现得更多，而是确认彼此是否合拍：沟通是否自然、价值观是否舒服、投入是否相对平衡。",
+action:"如果互动基础不错，可以比以前表达得更清楚一点，例如主动邀约或表达想继续了解的意愿。给对方回应的空间，也给自己一个观察期限，看看关系是否双向发展。"
+},
+"深度上头": {
+title:"你的情感投入已经相当明显",
+detail:"TA很可能已经占据你不少注意力，你会期待互动、在意反馈，也容易把未来的可能性想得很具体。这种投入本身没有对错，但当期待越来越高时，容易不自觉地替对方补全心意，或把对方的每个反应都看得很重。请记住：喜欢一个人可以很认真，但关系的进展需要双方共同参与。",
+action:"把注意力同时放回两件事：一是看对方有没有持续、明确的回应；二是照顾好自己的生活、朋友和节奏。如果你一直在主动、等待和解释，不妨暂停一下，看看对方是否也愿意向你走来。"
+}
+};
+const personaDetails = {
+"藏不住的收藏家":{inner:"你表达喜欢的方式，可能不是直接说出口，而是默默记住TA说过的话、留意TA的动态，或在生活里不经意地把TA和某些事情联系起来。你很会观察细节，但对方未必知道这些关注意味着什么。",pattern:"容易把「持续关注」当成关系正在推进的感觉；但看见TA的生活，不等于真正进入TA的生活。",steps:["挑一个你们都能接住的话题，发起一次自然对话。","聊天时不必只问问题，也分享一点自己的近况，让交流变成双向。","观察TA是否会主动延续话题，而不是只看TA有没有更新动态。"]},
+"等风来的诗人":{inner:"你心里可能已经排练过很多种相处场景，但真正行动时又希望一切恰到好处。你在意被拒绝后的尴尬，也不想显得太主动，于是容易把决定权交给时机。",pattern:"容易等待一个「完美信号」，但现实里的关系通常是在普通互动中慢慢变清楚的。",steps:["不要把第一次主动想得太重，一句有具体内容的问候就够了。","如果聊得自然，可以提出低压力的邀约，例如喝咖啡或一起参加活动。","看对方是否愿意接球；如果回应持续冷淡，就不必一直替关系找理由。"]},
+"勇敢的靠近者":{inner:"你比较愿意把好感变成行动，不想长期停留在猜测里。你可能会主动找话题、创造见面机会，也愿意承担一点不确定性。这种坦率让关系有机会向前，但也要记得给彼此留出平衡的空间。",pattern:"容易因为自己愿意主动，就不知不觉承担了大部分推进关系的工作。",steps:["继续自然表达，但不要把每次互动都变成一次关系考核。","留意对方是否也会主动联系、提出见面或关心你的生活。","如果长期只有你在推动，适当放慢节奏，确认这是不是你想要的相处方式。"]},
+"理性的观察家":{inner:"你不太容易被一时的热情带走，更倾向于通过相处判断一个人是否适合自己。你在意边界、稳定和实际表现，这让你比较能保护自己的节奏。只是有时你可能想等到足够确定，才愿意让对方知道你的心意。",pattern:"容易把谨慎变成迟迟不行动，也可能因为过度分析而忽略当下相处的感受。",steps:["给自己一个小幅度表达的机会，不需要一次就说清全部心意。","除了观察TA是否符合期待，也留意自己和TA相处时是否放松、自在。","允许关系在了解中逐渐清晰，不必把每一步都提前规划好。"]},
+"温柔的陪伴者":{inner:"你表达在意的方式往往很具体：记得对方的偏好、关心对方的状态，愿意花时间倾听。你可能不太擅长直接提出自己的需要，却很容易先照顾别人的感受。",pattern:"容易把「我愿意为TA做很多」当成关系亲近的证明，但真正舒服的关系也应该有人主动关心你。",steps:["关心TA的同时，也说说自己的想法和需要。","不要只用付出换取回应，看看对方是否也愿意了解你、照顾你。","当互动不平衡时，试着减少单方面投入，而不是一味增加努力。"]},
+"心动的幻想家":{inner:"你对关系的想象力很丰富，也容易从一些小互动里感受到浪漫的可能。你可能已经想过如果在一起会怎样、下一次见面会发生什么。这份期待让心动很有趣，但也可能让你比现实进展更早投入。",pattern:"容易把模糊信号解释成明确好感，或在还不够了解时，就先对关系产生很高期待。",steps:["把注意力放回可观察的事实：TA是否主动、是否兑现承诺、是否持续回应。","每当开始脑补未来，可以问问自己：目前有哪些真实互动支持这个判断？","保留浪漫，也给关系时间。先了解真实的TA，再决定投入多少。"]},
+"自由的心动者":{inner:"你可以享受喜欢一个人的感觉，但不会轻易让它接管生活。你有自己的安排和关注点，也比较能接受关系暂时没有答案。这份稳定是优势，不过有时别人可能看不出你其实有好感。",pattern:"容易因为太习惯独立，而把表达好感也省略掉，让关系缺少向前发展的信号。",steps:["继续保持自己的生活重心，不必为了喜欢谁而改变全部安排。","如果确实想进一步了解，可以给出清晰但轻松的信号。","在独立和表达之间找到平衡：不依赖对方，也不刻意让对方猜。"]},
+"反复横跳的侦探":{inner:"你很容易注意到互动中的细节，也会试着从回复速度、语气和一些小变化里寻找线索。你并不是不想行动，而是希望先确认安全、确认对方也有意思，再决定要不要靠近。",pattern:"容易在信息不足时反复推理，越分析越不确定，最后把精力花在猜测上。",steps:["区分事实和推测：对方确实做了什么，哪些只是你对细节的解释？","选一个低风险的小行动，直接创造一次真实互动。","看一段时间内稳定的行为，不要用单条消息或一次情绪波动定义整段关系。"]}
+};
+function dimensionReading(name,score){
+ const map={
+ "心动关注":["你会自然留意TA的消息、动态和生活细节。TA已经进入你的注意力范围，但关注本身还不等于彼此熟悉。","你会在某些时刻想到TA，但注意力并没有长期停留在TA身上。你仍在观察这份好感是否值得继续。","TA目前并没有占据你太多注意力。你可能只是觉得TA有吸引力，或还缺少让你持续关注的互动。"],
+ "情感投入":["你愿意花心思了解TA，也会在意TA的感受。对你来说，TA不只是一个有趣的人，而是一个你愿意认真认识的人。","你有一定情感投入，但会根据互动情况调整。继续相处一段时间，可能更容易看清自己的真实感受。","你目前比较保留，不太会主动投入很多情绪或时间。这不代表冷漠，也可能只是关系还没发展到那个阶段。"],
+ "关系期待":["你对关系发展有较明确的期待，可能想过进一步相处的样子。记得让期待和现实互动保持同步。","你对未来有一些想法，但仍保留观察空间。你可能想知道彼此是否合适，再决定投入多少。","你暂时没有强烈的关系预期。比起设想未来，你更倾向先看当下相处是否舒服。"],
+ "主动靠近":["你愿意创造交流机会，也不完全依赖对方先行动。接下来可以关注互动是否双向，而不是只看自己做了多少。","你会在合适的时候靠近，但通常需要一点契机或安全感。小幅度、低压力的主动可能更适合你。","你比较少主动表达，可能在等待对方先释放信号。若你想让关系有变化，可以从一个自然的小动作开始。"],
+ "自我稳定":["即使在意TA，你大体仍能照顾自己的情绪和生活。你能喜欢一个人，也能保留自己的节奏。","你有时能把注意力放回自己，有时也会被互动影响。试着觉察什么时候开始过度猜测，再把精力拉回现实生活。","这段关系可能比较容易牵动你的情绪。请不要把对方的回复速度或态度当成衡量自己价值的标准。"]
+ };
+ let band=score>=75?0:score>=40?1:2;return map[name][band];
+}
+function relationshipRead(r){
+ const d=r.dim, high=dims.filter(x=>d[x]>=75&&x!=="自我稳定"), low=dims.filter(x=>d[x]<40&&x!=="自我稳定");
+ let intro=r.heart>=61?"从目前的答案看，你的好感已经比较明确，重点开始从「我是不是喜欢TA」转向「你们是否有机会建立舒服、互相的互动」。":r.heart>=31?"你目前更像处在了解和确认的阶段：有一些在意，但还需要更多真实相处，才能知道这份感觉会不会继续发展。":"现阶段的心动信号比较轻。你可以允许自己先认识TA，不必急着把普通好感解释成一段关系的开始。";
+ let contrast=high.length?`比较突出的部分是${high.join("、")}，说明你在这些方面的表现更明显。`:"你的各项表现没有特别突出的单一方向，整体比较平均。";
+ if(low.length)contrast+=`相对保留的是${low.join("、")}，这可能意味着你暂时还没有准备好在这些方面投入，或现实互动还不够多。`;
+ return intro+contrast+" 这不是对关系结果的预测，而是根据你这次的回答，整理出的一种当前状态。";
+}
+function nextSteps(r){
+ const p=r.persona, d=r.dim, detail=personaDetails[p.name];
+ let first=detail.steps[0], second=detail.steps[1], third=detail.steps[2];
+ if(d["自我稳定"]<40)third="给自己设一个「不反复查看消息」的小边界，把注意力安排回工作、学习、朋友和休息。对方的反应不能决定你的价值。";
+ if(d["主动靠近"]>=75&&d["自我稳定"]<40)first="你可以主动，但先别连续加码投入。发出一次清晰、轻松的邀请后，留意对方是否也愿意回应。";
+ return [first,second,third];
+}
+
+function renderResult(){
+ let r=result,p=r.persona,ld=levelDetails[r.level[1]],pd=personaDetails[p.name],steps=nextSteps(r);
+ let dimensionHtml=dims.map(d=>`<div class="metric"><div class="metric-row"><span>${d}</span><span>${r.dim[d]}分</span></div><div class="bar"><i style="width:${r.dim[d]}%"></i></div><p class="mini" style="margin:7px 0 0">${dimensionReading(d,r.dim[d])}</p></div>`).join("");
+ app.innerHTML=`<section class="panel"><div class="result-head"><div class="score-label">YOUR HEART INDEX</div><div class="score">${r.heart}<small style="font-size:22px">/100</small></div><span class="level">${r.level[1]}</span><h2>${ld.title}</h2><div class="desc">${ld.detail}</div></div></section>
+ <section class="panel" style="margin-top:14px"><h3 class="section-title">你的心动五维画像</h3>${dimensionHtml}<p class="mini" style="margin-top:14px">心动指数由前16题计算；自我稳定维度单独呈现，不计入心动指数。情绪波动不等于喜欢得更多。</p></section>
+ <section class="panel" style="margin-top:14px"><div class="eyebrow">YOUR CURRENT PATTERN</div><h3 class="section-title" style="margin-top:8px">你目前的关系状态</h3><p class="advice">${relationshipRead(r)}</p></section>
+ <section class="persona"><div class="emoji">${p.emoji}</div><div class="eyebrow">YOUR HEART PERSONALITY</div><h3>${p.name}</h3><div class="mini">${p.tag}</div><p class="quote">“${p.line}”</p><p>${p.body}</p><p>${pd.inner}</p><p><b>你可能容易出现的模式：</b>${pd.pattern}</p></section>
+ <section class="panel"><h3 class="section-title">接下来，可以试着这样做</h3><p class="desc">${ld.action}</p><ol class="advice" style="padding-left:20px">${steps.map(s=>`<li style="padding:5px 0">${s}</li>`).join("")}</ol><div class="mini" style="margin-top:12px">不需要一次完成所有建议，挑一件你觉得自然、舒服的事开始就好。</div></section>
+ <section class="panel" style="margin-top:14px"><h3 class="section-title">最后，想对你说</h3><p class="advice">喜欢一个人，不需要把自己变成侦探，也不需要靠不断付出来证明真心。你可以期待，也可以主动；可以心动，也可以保留边界。真正值得继续的关系，不只让你有期待，也会让你感受到回应、尊重和自在。</p></section>
+ <section class="panel share-wrap" style="margin-top:14px"><h3 class="section-title">把你的心动结果带走</h3><canvas id="share" class="share-canvas" width="900" height="1200"></canvas><p class="mini">长按图片保存，或使用下方按钮分享给朋友。</p><button class="btn" id="download">保存结果卡片</button><button class="btn secondary" id="shareBtn">分享结果</button><button class="btn secondary" id="again">重新测试</button></section>`;
+ try{drawShare();}catch(err){console.error("Share card error:",err);const c=document.getElementById("share");if(c)c.classList.add("hidden");}
+ document.getElementById("download").onclick=downloadCard;document.getElementById("shareBtn").onclick=shareCard;document.getElementById("again").onclick=()=>{answers=Array(20).fill(null);current=0;renderIntro()}
+}
+function drawShare(){let c=document.getElementById("share"),ctx=c.getContext("2d"),r=result,p=r.persona;let g=ctx.createLinearGradient(0,0,900,1200);g.addColorStop(0,"#fff4f3");g.addColorStop(1,"#f4eaf3");ctx.fillStyle=g;ctx.fillRect(0,0,900,1200);ctx.fillStyle="#76566d";ctx.textAlign="center";ctx.font="bold 34px sans-serif";ctx.fillText("HEART NOTES  ♡",450,105);ctx.fillStyle="#9b7a8d";ctx.font="26px sans-serif";ctx.fillText("你对TA的心动，究竟到了哪一步？",450,175);ctx.fillStyle="#76566d";ctx.font="bold 150px sans-serif";ctx.fillText(String(r.heart),450,410);ctx.font="32px sans-serif";ctx.fillText("/ 100  心动指数",450,470);ctx.fillStyle="#b45f78";roundRect(ctx,285,520,330,70,35,"#fff0f2");ctx.font="bold 30px sans-serif";ctx.fillText(r.level[1],450,566);ctx.fillStyle="#76566d";ctx.font="72px sans-serif";ctx.fillText(p.emoji,450,720);ctx.font="bold 48px sans-serif";ctx.fillText(p.name,450,800);ctx.fillStyle="#806f7d";ctx.font="28px sans-serif";wrapText(ctx,p.line,450,875,700,45);ctx.font="24px sans-serif";ctx.fillText("心动可以不讲道理，也别忘了好好喜欢自己。",450,1080);ctx.fillStyle="#ad9ca8";ctx.font="20px sans-serif";ctx.fillText("仅供娱乐与自我探索 · HEART NOTES",450,1140)}
+function roundRect(ctx,x,y,w,h,r,color){
+ ctx.fillStyle=color;ctx.beginPath();
+ if(typeof ctx.roundRect==="function"){ctx.roundRect(x,y,w,h,r);}
+ else{ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.quadraticCurveTo(x+w,y,x+w,y+r);ctx.lineTo(x+w,y+h-r);ctx.quadraticCurveTo(x+w,y+h,x+w-r,y+h);ctx.lineTo(x+r,y+h);ctx.quadraticCurveTo(x,y+h,x,y+h-r);ctx.lineTo(x,y+r);ctx.quadraticCurveTo(x,y,x+r,y);}
+ ctx.closePath();ctx.fill();
+}
+function wrapText(ctx,text,x,y,maxWidth,lineHeight){let words=text.split("");let line="",yy=y;for(let n=0;n<words.length;n++){let test=line+words[n];if(ctx.measureText(test).width>maxWidth&&line){ctx.fillText(line,x,yy);line=words[n];yy+=lineHeight}else line=test}if(line)ctx.fillText(line,x,yy)}
+function downloadCard(){const c=document.getElementById("share");if(!c){alert("分享卡片暂时不可用，但你的文字结果已经生成。");return;}try{let a=document.createElement("a");a.download="我的心动测试结果.png";a.href=c.toDataURL("image/png");a.click()}catch(e){alert("当前浏览器暂时无法导出图片，请尝试截图保存结果。")}}
+async function shareCard(){let c=document.getElementById("share");if(navigator.share&&navigator.canShare){c.toBlob(async blob=>{let file=new File([blob],"心动测试结果.png",{type:"image/png"});try{await navigator.share({title:"我的心动测试结果",text:`我的心动指数是${result.heart}分，人格是${result.persona.name}。你也来测测吧！`,files:[file]})}catch(e){} })}else downloadCard()}
+if(sessionStorage.getItem("heart_access")==="1")renderIntro();else renderGate();
+</script>
+</body></html>
